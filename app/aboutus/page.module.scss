@@ -1,0 +1,56 @@
+// app/aboutus/page.module.scss
+.page {
+  padding: 80px 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+
+  h1 {
+    font-size: 42px;
+    margin-bottom: 40px;
+    text-align: center;
+    color: #1a1a1a;
+  }
+
+  .content {
+    p {
+      color: #4b5563;
+      font-size: 17px;
+      line-height: 1.8;
+      margin-bottom: 25px;
+    }
+
+    h2 {
+      font-size: 32px;
+      margin: 60px 0 40px;
+      text-align: center;
+      color: #1a1a1a;
+    }
+  }
+
+  .values {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+  }
+
+  .valueCard {
+    background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+
+    h3 {
+      font-size: 22px;
+      margin-bottom: 12px;
+      color: #0066cc;
+    }
+
+    p {
+      color: #6b7280;
+      font-size: 14px;
+      line-height: 1.6;
+      margin: 0;
+    }
+  }
+}

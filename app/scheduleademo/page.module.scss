@@ -1,0 +1,73 @@
+// app/scheduleademo/page.module.scss
+.page {
+  padding: 80px 20px;
+  max-width: 700px;
+  margin: 0 auto;
+
+  h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #1a1a1a;
+  }
+
+  .subtitle {
+    text-align: center;
+    color: #6b7280;
+    font-size: 18px;
+    margin-bottom: 50px;
+  }
+
+  .form {
+    background: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+  }
+
+  .formGroup {
+    margin-bottom: 25px;
+
+    label {
+      display: block;
+      margin-bottom: 8px;
+      color: #1a1a1a;
+      font-weight: 500;
+      font-size: 15px;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      font-size: 15px;
+      font-family: inherit;
+
+      &:focus {
+        outline: none;
+        border-color: #0066cc;
+      }
+    }
+
+    textarea {
+      resize: vertical;
+    }
+  }
+
+  .submitBtn {
+    width: 100%;
+    background: #ff7a00;
+    color: #fff;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background 0.3s;
+
+    &:hover {
+      background: #e66d00;
+    }
+  }
+}

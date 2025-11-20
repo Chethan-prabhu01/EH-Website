@@ -1,0 +1,46 @@
+// app/sitemap/page.module.scss
+.page {
+  padding: 80px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  h1 {
+    font-size: 42px;
+    margin-bottom: 60px;
+    text-align: center;
+    color: #1a1a1a;
+  }
+
+  .sitemapGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 50px;
+  }
+
+  .column {
+    h3 {
+      font-size: 20px;
+      margin-bottom: 20px;
+      color: #0066cc;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+
+      li {
+        margin-bottom: 12px;
+
+        a {
+          color: #4b5563;
+          font-size: 15px;
+          transition: color 0.3s;
+
+          &:hover {
+            color: #ff7a00;
+          }
+        }
+      }
+    }
+  }
+}

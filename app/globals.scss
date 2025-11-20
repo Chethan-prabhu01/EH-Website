@@ -1,0 +1,65 @@
+// app/globals.scss
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  background-color: #ffffff;
+  color: #1a1a1a;
+  line-height: 1.6;
+}
+
+a:not(button a) {
+  text-decoration: none;
+  color: inherit;
+  position: relative;
+  transition: color 0.3s;
+
+  &:after {
+    content: '';
+    display: block;
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 0;
+    height: 2px;
+    background: #0066cc; // Blue underline
+    transition: width 0.3s;
+  }
+
+  &:hover:after {
+    width: 100%;
+  }
+}
+
+// Exclude links that wrap buttons
+a:has(button) {
+  &:after {
+    display: none;
+  }
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-family: inherit;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+// Search highlight styles
+.search-highlight {
+  background-color: #ffeb3b;
+  padding: 2px 4px;
+  border-radius: 2px;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}

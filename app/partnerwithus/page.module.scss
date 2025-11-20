@@ -1,0 +1,108 @@
+// app/partnerwithus/page.module.scss
+.page {
+  padding: 80px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+
+  h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #1a1a1a;
+  }
+
+  .subtitle {
+    text-align: center;
+    color: #6b7280;
+    font-size: 18px;
+    margin-bottom: 60px;
+  }
+
+  .info {
+    background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+    padding: 40px;
+    border-radius: 12px;
+    margin-bottom: 50px;
+
+    h2 {
+      font-size: 26px;
+      margin-bottom: 20px;
+      color: #0066cc;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 0;
+
+      li {
+        color: #4b5563;
+        font-size: 16px;
+        line-height: 1.8;
+        margin-bottom: 12px;
+        padding-left: 30px;
+        position: relative;
+
+        &:before {
+          content: '✓';
+          position: absolute;
+          left: 0;
+          color: #ff7a00;
+          font-weight: bold;
+        }
+      }
+    }
+  }
+
+  .form {
+    background: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+
+    h2 {
+      font-size: 24px;
+      margin-bottom: 30px;
+      color: #1a1a1a;
+    }
+
+    .formGroup {
+      margin-bottom: 20px;
+
+      input,
+      textarea,
+      select {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #e5e7eb;
+        border-radius: 8px;
+        font-size: 15px;
+        font-family: inherit;
+
+        &:focus {
+          outline: none;
+          border-color: #0066cc;
+        }
+      }
+
+      textarea {
+        resize: vertical;
+      }
+    }
+
+    .submitBtn {
+      width: 100%;
+      background: #ff7a00;
+      color: #fff;
+      padding: 14px;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      margin-top: 10px;
+      transition: background 0.3s;
+
+      &:hover {
+        background: #e66d00;
+      }
+    }
+  }
+}

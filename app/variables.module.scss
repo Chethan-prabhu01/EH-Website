@@ -1,0 +1,97 @@
+@use "sass:color";
+
+// Colors
+$primary-color: #0047AB;
+$secondary-color: #FF8A5B;
+$text-dark: #1a1a1a;
+$text-light: #666666;
+$background-light: #F8F9FA;
+$white: #FFFFFF;
+$border-color: #E0E0E0;
+$blue-banner: #003D82;
+
+// Typography
+$font-primary: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+$font-weight-regular: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+// Spacing
+$spacing-xs: 0.5rem;
+$spacing-sm: 1rem;
+$spacing-md: 1.5rem;
+$spacing-lg: 2rem;
+$spacing-xl: 3rem;
+$spacing-xxl: 4rem;
+
+// Breakpoints
+$breakpoint-mobile: 480px;
+$breakpoint-tablet: 768px;
+$breakpoint-desktop: 1024px;
+$breakpoint-wide: 1280px;
+
+// Border Radius
+$border-radius-sm: 4px;
+$border-radius-md: 8px;
+$border-radius-lg: 12px;
+$border-radius-xl: 16px;
+
+// Shadows
+$shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1);
+$shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+$shadow-lg: 0 10px 20px rgba(0, 0, 0, 0.15);
+
+// Transitions
+$transition-fast: 0.2s ease;
+$transition-normal: 0.3s ease;
+$transition-slow: 0.5s ease;
+
+// Mixins
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@mixin container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 $spacing-md;
+}
+
+@mixin button-primary {
+  background-color: $secondary-color;
+  color: $white;
+  padding: 12px 32px;
+  border-radius: $border-radius-md;
+  font-weight: $font-weight-semibold;
+  transition: all $transition-normal;
+  
+  &:hover {
+    background-color: color.adjust($secondary-color, $lightness: -10%, $space: hsl);
+    transform: translateY(-2px);
+    box-shadow: $shadow-md;
+  }
+}
+
+@mixin button-secondary {
+  background-color: transparent;
+  color: $primary-color;
+  border: 2px solid $primary-color;
+  padding: 10px 30px;
+  border-radius: $border-radius-md;
+  font-weight: $font-weight-semibold;
+  transition: all $transition-normal;
+  
+  &:hover {
+    background-color: $primary-color;
+    color: $white;
+  }
+}

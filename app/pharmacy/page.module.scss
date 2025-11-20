@@ -1,0 +1,58 @@
+// app/pharmacy/page.module.scss
+.page {
+  padding: 80px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+
+  h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #1a1a1a;
+  }
+
+  .subtitle {
+    text-align: center;
+    color: #6b7280;
+    font-size: 18px;
+    margin-bottom: 60px;
+  }
+
+  .section {
+    margin-bottom: 50px;
+
+    h2 {
+      font-size: 28px;
+      margin-bottom: 20px;
+      color: #0066cc;
+    }
+
+    p {
+      color: #4b5563;
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 0;
+
+      li {
+        color: #4b5563;
+        font-size: 16px;
+        line-height: 1.8;
+        margin-bottom: 12px;
+        padding-left: 30px;
+        position: relative;
+
+        &:before {
+          content: '✓';
+          position: absolute;
+          left: 0;
+          color: #ff7a00;
+          font-weight: bold;
+        }
+      }
+    }
+  }
+}

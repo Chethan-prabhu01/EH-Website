@@ -1,0 +1,46 @@
+// app/faqs/page.module.scss
+.page {
+  padding: 80px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+
+  h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #1a1a1a;
+  }
+
+  .subtitle {
+    text-align: center;
+    color: #6b7280;
+    font-size: 18px;
+    margin-bottom: 60px;
+  }
+
+  .faqList {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .faqItem {
+    background: #f9fafb;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+
+    h3 {
+      font-size: 20px;
+      margin-bottom: 15px;
+      color: #0066cc;
+    }
+
+    p {
+      color: #4b5563;
+      font-size: 16px;
+      line-height: 1.7;
+      margin: 0;
+    }
+  }
+}

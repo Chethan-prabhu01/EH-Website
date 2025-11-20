@@ -1,0 +1,61 @@
+// app/careers/page.module.scss
+.page {
+  padding: 80px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+
+  h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #1a1a1a;
+  }
+
+  .subtitle {
+    text-align: center;
+    color: #6b7280;
+    font-size: 18px;
+    margin-bottom: 60px;
+  }
+
+  .openings {
+    h2 {
+      font-size: 28px;
+      margin-bottom: 30px;
+      color: #1a1a1a;
+    }
+  }
+
+  .jobCard {
+    background: #f9fafb;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    margin-bottom: 25px;
+
+    h3 {
+      font-size: 22px;
+      margin-bottom: 10px;
+      color: #1a1a1a;
+    }
+
+    .meta {
+      color: #6b7280;
+      font-size: 15px;
+      margin-bottom: 20px;
+    }
+
+    .applyBtn {
+      background: #0066cc;
+      color: #fff;
+      padding: 10px 24px;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: background 0.3s;
+
+      &:hover {
+        background: #0052a3;
+      }
+    }
+  }
+}
