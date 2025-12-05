@@ -15,19 +15,12 @@ export default function Navbar() {
 
   // Adaptive links
 const navLinks =
-  pathname.startsWith('/products')
-    ? [
-        { href: '/products', label: 'Products' },
-        { href: '/solutions', label: 'Solutions' },
-        { href: '/resources', label: 'Resources' },
-        { href: '/who-we-are', label: 'Who We Are' }
-      ]
-    : [
+[
         { href: '/products', label: 'Products' },
         { href: '/services', label: 'Services' },
-        { href: '/specialities', label: 'Specialities' },
+        { href: '/who-we-are', label: 'Who We Serve' },
+        { href: '/specialities', label: 'Company' },
         { href: '/resources', label: 'Resources' },
-        { href: '/who-we-are', label: 'Who We Are' },
         { href: '/contact', label: 'Contact' }
       ];
 

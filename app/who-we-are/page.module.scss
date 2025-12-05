@@ -1,52 +1,94 @@
-// app/who-we-are/page.module.scss
 .page {
-  padding: 80px 20px;
-  max-width: 900px;
-  margin: 0 auto;
+  min-height: 100vh;
+  background: #f3f7ff; /* same light blue as other menu pages */
+}
 
-  h1 {
-    font-size: 42px;
-    margin-bottom: 60px;
-    text-align: center;
-    color: #1a1a1a;
+/* main two-column area */
+.contentArea {
+  max-width: 1110px;
+  margin: 0 auto;      /* remove top margin */
+  padding: 0 40px;     /* no top padding */
+}
+
+.columnsRow {
+  display: flex;
+  gap: 120px; /* distance between Medical Specialties & By Practice Size */
+}
+
+.col {
+  min-width: 240px;
+}
+
+.mainTitle {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 50px;
+}
+
+.col p {
+  margin: 20px 0;
+  font-size: 13.5px;
+  color: #4b5563;
+}
+
+/* thin line under lists */
+.divider {
+  max-width: 1110px;
+  margin: 40px auto 0 auto;
+  padding: 0 40px;
+  border-bottom: 1px solid #d0ddf5;
+}
+
+/* bottom “Schedule a Demo” strip */
+.bottomBar {
+  max-width: 1110px;
+  margin: 10px auto 0 auto;
+  padding: 10px 40px 40px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bottomText {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.iconRow {
+  display: flex;
+  gap: 22px;
+}
+
+.iconBtn {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 16px;
+  color: #4b5563;
+  transition: color 0.2s, transform 0.15s;
+
+  &:hover {
+    color: #1d4ed8;
+    transform: translateY(-1px);
+  }
+}
+
+/* responsive */
+@media (max-width: 800px) {
+  .contentArea {
+    padding: 0 20px;
   }
 
-  .section {
-    margin-bottom: 50px;
+  .columnsRow {
+    flex-direction: column;
+    gap: 28px;
+  }
 
-    h2 {
-      font-size: 28px;
-      margin-bottom: 20px;
-      color: #0066cc;
-    }
-
-    p {
-      color: #4b5563;
-      font-size: 16px;
-      line-height: 1.8;
-      margin-bottom: 15px;
-    }
-
-    ul {
-      list-style: none;
-      padding-left: 0;
-
-      li {
-        color: #4b5563;
-        font-size: 16px;
-        line-height: 1.8;
-        margin-bottom: 12px;
-        padding-left: 30px;
-        position: relative;
-
-        &:before {
-          content: '✓';
-          position: absolute;
-          left: 0;
-          color: #ff7a00;
-          font-weight: bold;
-        }
-      }
-    }
+  .bottomBar {
+    padding: 10px 20px 28px 20px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
   }
 }

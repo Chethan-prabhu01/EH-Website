@@ -20,7 +20,7 @@ export default function RootLayout({
   const pathname = usePathname();
   
   // Hide footer on products page
-  const showFooter = !pathname.startsWith('/products');
+  const showFooter = !pathname.startsWith('/products') && !pathname.startsWith('/resources') && !pathname.startsWith('/services') && !pathname.startsWith('/who-we-are') && !pathname.startsWith('/specialities') && !pathname.startsWith('/contact');
 
   return (
     <html lang="en">

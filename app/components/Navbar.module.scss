@@ -51,6 +51,7 @@
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 20px;
+    column-gap: 24px;        /* add small global gap */
   }
 
   .logo {
@@ -67,11 +68,12 @@
   }
 
   .navLinks {
-    display: flex;
+     display: flex;
     list-style: none;
-    gap: 32px;
+    gap: 24px;               /* reduce if you want links closer to each other */
     margin: 0;
-
+    margin-left: 10px;
+    margin-right: 170px;
     li a {
       color: #4b5563;
       font-weight: 500;
@@ -81,7 +83,7 @@
       transition: color 0.3s;
 
       &:hover {
-        color: blue; // Blue text on hover
+        color: blue; 
       }
 
       &:after {

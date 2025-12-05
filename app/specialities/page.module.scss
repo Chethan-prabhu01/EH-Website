@@ -1,43 +1,143 @@
-// app/specialities/page.module.scss
-.page {
-  padding: 80px 20px;
-  max-width: 1200px;
-  margin: 0 auto;
+.companyPage {
+  min-height: 100vh;
+  background: #f3f7ff;
+}
 
-  h1 {
-    font-size: 42px;
-    margin-bottom: 20px;
-    text-align: center;
-    color: #1a1a1a;
+/* Main columns layout */
+.columnsSection {
+  max-width: 960px;
+  margin: 0px auto 0 auto;
+  padding: 0 32px;
+  display: flex;
+  gap: 48px;
+}
+
+/* Left column for title + button */
+.leftCol {
+  min-width: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+/* Title styling */
+.mainTitle {
+  font-size: 20px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 22px;
+}
+
+.knowMoreBtn {
+  padding: 8px 22px;
+  border-radius: 8px;
+  border: 1px solid #c5d7ff;
+  background: #fff;
+  color: #111827;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+
+  &:hover {
+    background: #e5f0ff;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.10);
   }
+}
 
-  .subtitle {
-    text-align: center;
-    color: #6b7280;
-    font-size: 18px;
-    margin-bottom: 50px;
+/* Links columns */
+.linkCol {
+  min-width: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.colTitle {
+  font-size: 15px;
+  font-weight: 600;
+  color: #215baf;
+  margin-bottom: 11px;
+}
+
+.linkItem {
+  font-size: 14px;
+  color: #232d46;
+  text-decoration: none;
+  margin-bottom: 6px;
+  transition: color 0.23s;
+
+  &:hover {
+    color: #1d4ed8;
   }
+}
 
-  .grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 25px;
+/* Divider line under main area */
+.divider {
+  max-width: 960px;
+  margin: 32px auto 0 auto;
+  padding: 0 32px;
+  border-bottom: 1px solid #d0ddf5;
+}
+
+/* Bottom bar for demo and icons */
+.bottomBar {
+  max-width: 960px;
+  margin: 10px auto 0 auto;
+  padding: 10px 32px 26px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bottomText {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.iconRow {
+  display: flex;
+  gap: 22px;
+}
+
+.iconBtn {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 16px;
+  color: #4b5563;
+  transition: color 0.2s, transform 0.15s;
+
+  &:hover {
+    color: #1d4ed8;
+    transform: translateY(-1px);
   }
+}
 
-  .card {
-    background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
-    padding: 30px;
-    border-radius: 12px;
-    text-align: center;
-    transition: transform 0.3s;
+/* Responsive for mobile/tablet */
+@media (max-width: 900px) {
+  .columnsSection,
+  .divider,
+  .bottomBar {
+    max-width: 100%;
+    padding: 0 16px;
+  }
+  .columnsSection {
+    gap: 22px;
+    flex-wrap: wrap;
+  }
+}
 
-    &:hover {
-      transform: translateY(-5px);
-    }
-
-    h3 {
-      font-size: 20px;
-      color: #0066cc;
-    }
+@media (max-width: 700px) {
+  .columnsSection {
+    flex-direction: column;
+    gap: 18px;
+  }
+  .bottomBar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding-bottom: 12px;
   }
 }
